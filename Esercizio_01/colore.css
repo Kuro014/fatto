@@ -1,0 +1,44 @@
+
+
+
+body{
+    font-family: Arial, sans-serif;
+}
+nav{
+   
+    background-color: paleturquoise;
+}
+h1,h2,h3{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    color: greenyellow;
+}
+h2,h3{
+    color: aqua;  
+}
+h3{
+     text-align: center;
+}
+div{
+    display: flex;
+}
+div img {
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+button{
+    margin-left: 700px;
+}
+article img {
+    object-fit: cover;
+    border-radius: 8px;
+}
+button:hover {
+    background-color: #1565c0;
+}
+footer{
+    background-image: url(\i.jpg);
+}
+footer > p{
+    color: crimson;
+}
